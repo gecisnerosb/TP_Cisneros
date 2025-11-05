@@ -1,8 +1,8 @@
 import pandas as pd
 import os
 
-ventas_file = "ventas.xlsx"
-clientes_file = "clientes.xlsx"
+ventas_file = "venta.xlsx"
+clientes_file = "cliente.xlsx"
 
 try:
 
